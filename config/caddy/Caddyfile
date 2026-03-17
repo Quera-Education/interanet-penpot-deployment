@@ -1,0 +1,4 @@
+{$DOMAIN} {
+    tls {$TLS_EMAIL}
+    reverse_proxy penpot-frontend:80
+}
