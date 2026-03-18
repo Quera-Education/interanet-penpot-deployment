@@ -15,3 +15,8 @@ backups/
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Ignore SSL Certificates and Private Keys
+*.pem
+*.key
+*.crt
