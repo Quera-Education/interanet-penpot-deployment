@@ -23,7 +23,6 @@ services:
       - ./config/certs:/etc/caddy/certs 
     environment:
       - CADDY_SITE_ADDRESS=${CADDY_SITE_ADDRESS}
-      - TLS_EMAIL=${TLS_EMAIL}
     networks:
       - penpot
     depends_on:

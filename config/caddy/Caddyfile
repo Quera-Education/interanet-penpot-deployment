@@ -3,6 +3,6 @@
     reverse_proxy penpot-frontend:80
 }
 
-http://caddy {
+{$CADDY_HTTP_ADDRESSES:http://caddy} {
     reverse_proxy penpot-frontend:80
 }
