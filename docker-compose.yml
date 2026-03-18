@@ -20,7 +20,7 @@ services:
       - ./config/caddy/Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data
       - caddy_config:/config
-      - .config/certs:/etc/caddy/certs 
+      - ./config/certs:/etc/caddy/certs 
     environment:
       - CADDY_SITE_ADDRESS=${CADDY_SITE_ADDRESS}
       - TLS_EMAIL=${TLS_EMAIL}
