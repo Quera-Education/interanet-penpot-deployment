@@ -1,8 +1,8 @@
 {$CADDY_SITE_ADDRESS} {
     tls /etc/caddy/certs/fullchain.pem /etc/caddy/certs/private.key
-    reverse_proxy penpot-frontend:80
+    reverse_proxy penpot-frontend:8080
 }
 
 {$CADDY_HTTP_ADDRESSES:http://caddy} {
-    reverse_proxy penpot-frontend:80
+    reverse_proxy penpot-frontend:8080
 }

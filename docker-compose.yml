@@ -23,6 +23,7 @@ services:
       - ./config/certs:/etc/caddy/certs 
     environment:
       - CADDY_SITE_ADDRESS=${CADDY_SITE_ADDRESS}
+      - CADDY_HTTP_ADDRESSES=${CADDY_HTTP_ADDRESSES}
     networks:
       - penpot
     depends_on:
