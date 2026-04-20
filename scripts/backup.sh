@@ -19,7 +19,7 @@ echo "Database backed up to $DB_BACKUP_FILE"
 
 # Backup Assets Volume
 echo "Backing up Assets..."
-docker compose run --rm \
+docker compose run --rm -u root \
   -v $(pwd)/backups:/backups \
   penpot-backend \
   tar czvf /backups/penpot_assets_${TIMESTAMP}.tar.gz -C /opt/data/assets .
