@@ -8,7 +8,7 @@ This repository contains the infrastructure configuration to run Penpot via Dock
 First, bring the repository to your local server and navigate into the directory.
 
 ```bash
-git clone http://git.amiirkhl.ir/interanet/penpot-deployment.git
+git clone https://github.com/Quera-Education/interanet-penpot-deployment.git
 cd penpot-deployment
 ```
 
@@ -44,13 +44,13 @@ Inside your `.env` file, alongside your secret keys, passwords, and SMTP details
 
 For **Domain-only** access (Standard):
 ```env
-CADDY_SITE_ADDRESS=https://design.amiirkhl.ir
+CADDY_SITE_ADDRESS=https://design.quera.org
 CADDY_HTTP_ADDRESSES=http://caddy
 ```
 
 For **Domain and Direct IP** access (Useful for DNS troubleshooting):
 ```env
-CADDY_SITE_ADDRESS=https://design.amiirkhl.ir
+CADDY_SITE_ADDRESS=https://design.quera.org
 CADDY_HTTP_ADDRESSES=http://YOUR_SERVER_IP, http://caddy
 ```
 *(Whenever you change these variables in the future to toggle IP access, simply run `docker compose up -d caddy` to apply the changes).*
